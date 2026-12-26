@@ -8,7 +8,7 @@ after the run. The code and outputs were not changed.
 
 ## How to run
 
-1. Open experiments.ipynb in Kaggle.
+1. Open Code.ipynb in Kaggle.
 2. Turn on GPU and Internet.
 3. Attach the dataset and run all cells.
 
